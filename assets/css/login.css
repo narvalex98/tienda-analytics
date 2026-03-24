@@ -1,0 +1,79 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo oscuro formal */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Contenedor del login */
+.login-container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Título */
+.login-container h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Botón */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #00c6ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: #0072ff;
+}
+
+/* Error */
+.error {
+    color: #ff4d4d;
+    margin-bottom: 15px;
+}
+
+/* Volver */
+.volver {
+    display: block;
+    margin-top: 15px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.volver:hover {
+    color: white;
+}
